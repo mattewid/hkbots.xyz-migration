@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>HKBots Migration</title>
   <style>
+    body {
+      display: flex;
+    }
     main{
       margin-left: auto;
       margin-right: auto;
@@ -16,11 +19,11 @@
 </head>
 <body>
   <main>
-    <h1>HKBots.xyz has migrated to AdEasly.com.</h1>
+    <h1>HKBots.xyz has migrated to <span style="color: blue;">AdEasly.com</span>.</h1>
     <p></p>
   </main>
   <script type="text/javascript">
-    let t = 5000;
+    let t = 5;
     const i = setInterval(() => {
       document.querySelector("p").textContent = `You will be redirected in ${t}s...`;
       t--;
