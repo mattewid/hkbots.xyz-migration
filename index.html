@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HKBots Migration</title>
+  <style>
+    main{
+      margin-left: auto;
+      margin-right: auto;
+    }
+    p {
+      color: green;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>HKBots.xyz has migrated to AdEasly.com.</h1>
+    <p></p>
+  </main>
+  <script type="text/javascript">
+    let t = 5000;
+    const i = setInterval(() => {
+      document.querySelector("p").textContent = `You will be redirected in ${t}s...`;
+      t--;
+      if(t === 0){
+        location.href = "https://adeasly.com";
+        clearInterval(i);
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
